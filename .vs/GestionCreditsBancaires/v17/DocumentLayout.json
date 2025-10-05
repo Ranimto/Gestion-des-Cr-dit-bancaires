@@ -1,0 +1,1014 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\validercredit\\validercredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\validercredit\\validercredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\persistance\\dbcontextapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\dbcontextapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\transactioncredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\transactioncredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\demandcredit\\demandecreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\demandcredit\\demandecreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\demandcredit\\demandecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\demandcredit\\demandecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\amortissementsmensuels\\commands\\createamortissementmensuel\\createamortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\amortissementsmensuels\\commands\\createamortissementmensuel\\createamortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\amortissementsmensuels\\commands\\updateamortissementmensuel\\updateamortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\amortissementsmensuels\\commands\\updateamortissementmensuel\\updateamortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\updatecredit\\updatecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\updatecredit\\updatecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\validercredit\\validercreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\validercredit\\validercreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\common\\exceptions\\forbiddenaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\common\\exceptions\\forbiddenaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\common\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\common\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\common\\exceptions\\creditalreadyprocessedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\common\\exceptions\\creditalreadyprocessedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\amortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\amortissementmensuel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\identity\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\banquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\banquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\amortissementmensuelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\amortissementmensuelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\deletecredit\\deletecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\deletecredit\\deletecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\banques\\commands\\createbanque\\createbanque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\banques\\commands\\createbanque\\createbanque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\banque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\banque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\banques\\queries\\listerbanques\\getallbanques.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\banques\\queries\\listerbanques\\getallbanques.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\utilisateur .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\utilisateur .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\identity\\utilisateuridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\utilisateuridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\identity\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\identity\\identityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\identity\\identityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\persistance\\idesigntimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\idesigntimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\migrations\\20250914192529_addadressetoutilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250914192529_addadressetoutilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\gestioncreditsbancaires.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\gestioncreditsbancaires.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\common\\interfaces\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\migrations\\20250811210710_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250811210710_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\commands\\updateuser\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\commands\\updateuser\\updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\infrastructure\\migrations\\dbcontextapplicationmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9FB7F8-92F3-4740-8FC7-2CB4D2C25288}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\dbcontextapplicationmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\commands\\updatecredit\\updatecreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\commands\\updatecredit\\updatecreditvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\commands\\updateuser\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\commands\\updateuser\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\commands\\createuser\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\commands\\createuser\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\queries\\listerusers\\getallusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\queries\\listerusers\\getallusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\credits\\queries\\listercredits\\getallcredits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\credits\\queries\\listercredits\\getallcredits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\commands\\createuser\\createuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\commands\\createuser\\createuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\users\\commands\\deleteuser\\deleteuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\users\\commands\\deleteuser\\deleteuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\amortissementsmensuels\\commands\\createamortissementmensuel\\createamortissementmensuelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\amortissementsmensuels\\commands\\createamortissementmensuel\\createamortissementmensuelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\application\\banques\\commands\\createbanque\\createbanquevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BD2809-418E-48A2-A970-BDB94A73B059}|Application\\Application.csproj|solutionrelative:application\\banques\\commands\\createbanque\\createbanquevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ranim\\Desktop\\Donet project\\CleanArchitecture\\src\\Application\\Common\\Mappings\\MappingExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\entities\\historiquecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\historiquecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\domain\\enums\\etatscredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42C0217E-5D72-484D-8C8F-C666CABE5FCE}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\etatscredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|c:\\users\\ranim\\desktop\\donet project\\gestioncreditsbancaires\\gestioncreditsbancaires.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE0006FF-7B79-47C7-BED4-C762CC4B10B7}|GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj|solutionrelative:gestioncreditsbancaires.webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbContextApplication.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Persistance\\DbContextApplication.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\DbContextApplication.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Persistance\\DbContextApplication.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\DbContextApplication.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAgwBIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:18:42.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DemandeCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DemandCredit\\DemandeCredit.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\DemandCredit\\DemandeCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DemandCredit\\DemandeCredit.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\DemandCredit\\DemandeCredit.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAiwEIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:31:43.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DemandeCreditValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DemandCredit\\DemandeCreditValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\DemandCredit\\DemandeCreditValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DemandCredit\\DemandeCreditValidator.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\DemandCredit\\DemandeCreditValidator.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:52:47.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Credit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Credit.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Credit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Credit.cs",
+              "RelativeToolTip": "Domain\\Entities\\Credit.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAmwEsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:42:57.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssemblyReference.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AssemblyReference.cs",
+              "RelativeDocumentMoniker": "Application\\AssemblyReference.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AssemblyReference.cs",
+              "RelativeToolTip": "Application\\AssemblyReference.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T22:03:44.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValiderCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\ValiderCredit\\ValiderCredit.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\ValiderCredit\\ValiderCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\ValiderCredit\\ValiderCredit.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\ValiderCredit\\ValiderCredit.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAgwFIAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T21:21:31.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateAmortissementMensuel.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuel.cs",
+              "RelativeDocumentMoniker": "Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuel.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuel.cs",
+              "RelativeToolTip": "Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAACTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:21:14.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\TransactionCredit.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\TransactionCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\TransactionCredit.cs",
+              "RelativeToolTip": "Domain\\Entities\\TransactionCredit.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAmwDsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:32:59.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "Domain\\Entities\\RefreshToken.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAD4vyYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:02:27.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateAmortissementMensuel.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\UpdateAmortissementMensuel\\UpdateAmortissementMensuel.cs",
+              "RelativeDocumentMoniker": "Application\\AmortissementsMensuels\\Commands\\UpdateAmortissementMensuel\\UpdateAmortissementMensuel.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\UpdateAmortissementMensuel\\UpdateAmortissementMensuel.cs",
+              "RelativeToolTip": "Application\\AmortissementsMensuels\\Commands\\UpdateAmortissementMensuel\\UpdateAmortissementMensuel.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T20:03:51.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DecaissementCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\NewFolder\\DecaissementCredit.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAD4vxsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:13:50.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\appsettings.json",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T21:39:52.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\UpdateCredit\\UpdateCredit.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\UpdateCredit\\UpdateCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\UpdateCredit\\UpdateCredit.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\UpdateCredit\\UpdateCredit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:55:59.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ForbiddenAccessException.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\ForbiddenAccessException.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Exceptions\\ForbiddenAccessException.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\ForbiddenAccessException.cs",
+              "RelativeToolTip": "Application\\Common\\Exceptions\\ForbiddenAccessException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:51:42.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ValiderCreditValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\ValiderCredit\\ValiderCreditValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\ValiderCredit\\ValiderCreditValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\ValiderCredit\\ValiderCreditValidator.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\ValiderCredit\\ValiderCreditValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T19:32:37.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DecaissementCreditValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\NewFolder\\DecaissementCreditValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:14:08.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:59:02.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "Application\\Common\\Exceptions\\ValidationException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:59:05.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreditAlreadyProcessedException.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\CreditAlreadyProcessedException.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Exceptions\\CreditAlreadyProcessedException.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Exceptions\\CreditAlreadyProcessedException.cs",
+              "RelativeToolTip": "Application\\Common\\Exceptions\\CreditAlreadyProcessedException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:35:15.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AmortissementMensuel.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\AmortissementMensuel.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\AmortissementMensuel.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\AmortissementMensuel.cs",
+              "RelativeToolTip": "Domain\\Entities\\AmortissementMensuel.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAQwD0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:42:52.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreditController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\CreditController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\CreditController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\CreditController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\CreditController.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAjwFkAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:19:04.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RoleSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\RoleSeeder.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\RoleSeeder.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\RoleSeeder.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\RoleSeeder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T19:49:45.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UtilisateurController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\UtilisateurController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\UtilisateurController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\UtilisateurController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\UtilisateurController.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAcwCcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:22:42.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BanqueController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\BanqueController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\BanqueController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\BanqueController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\BanqueController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:20:47.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAFwAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:15:34.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AmortissementMensuelController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\AmortissementMensuelController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\AmortissementMensuelController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\AmortissementMensuelController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\AmortissementMensuelController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwB0AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:19:02.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DeleteCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DeleteCredit\\DeleteCredit.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\DeleteCredit\\DeleteCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\DeleteCredit\\DeleteCredit.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\DeleteCredit\\DeleteCredit.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:06:56.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Banque.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Banque.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Banque.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Banque.cs",
+              "RelativeToolTip": "Domain\\Entities\\Banque.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAAB0AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:06:52.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateBanque.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Commands\\CreateBanque\\CreateBanque.cs",
+              "RelativeDocumentMoniker": "Application\\Banques\\Commands\\CreateBanque\\CreateBanque.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Commands\\CreateBanque\\CreateBanque.cs",
+              "RelativeToolTip": "Application\\Banques\\Commands\\CreateBanque\\CreateBanque.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:04:59.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetAllBanques.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Queries\\ListerBanques\\GetAllBanques.cs",
+              "RelativeDocumentMoniker": "Application\\Banques\\Queries\\ListerBanques\\GetAllBanques.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Queries\\ListerBanques\\GetAllBanques.cs",
+              "RelativeToolTip": "Application\\Banques\\Queries\\ListerBanques\\GetAllBanques.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T20:06:55.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAArwBQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T20:01:26.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T15:10:16.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:07:58.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Program.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Program.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAArwFoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:08:43.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IDesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Persistance\\IDesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\IDesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Persistance\\IDesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\IDesignTimeDbContextFactory.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:32:59.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Utilisateur .cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Utilisateur .cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Utilisateur .cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\Utilisateur .cs",
+              "RelativeToolTip": "Domain\\Entities\\Utilisateur .cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAewDMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:45:00.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IdentityService.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\IdentityService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\IdentityService.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\IdentityService.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\IdentityService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:34:42.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UtilisateurIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\UtilisateurIdentity.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\UtilisateurIdentity.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\UtilisateurIdentity.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\UtilisateurIdentity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:41:39.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\JwtService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Identity\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Identity\\JwtService.cs",
+              "RelativeToolTip": "Infrastructure\\Identity\\JwtService.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAA3wGMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:13:49.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250914192529_AddAdresseToUtilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\20250914192529_AddAdresseToUtilisateur.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250914192529_AddAdresseToUtilisateur.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\20250914192529_AddAdresseToUtilisateur.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250914192529_AddAdresseToUtilisateur.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T13:15:54.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GestionCreditsBancaires.WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\GestionCreditsBancaires.WebAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T13:04:59.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IIdentityService.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Interfaces\\IIdentityService.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IIdentityService.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Common\\Interfaces\\IIdentityService.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IIdentityService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:38:19.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T21:46:51.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250811210710_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\20250811210710_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250811210710_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\20250811210710_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250811210710_InitialCreate.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAQwCgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:07:26.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdateUser.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\UpdateUser\\UpdateUser.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Commands\\UpdateUser\\UpdateUser.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\UpdateUser\\UpdateUser.cs",
+              "RelativeToolTip": "Application\\Users\\Commands\\UpdateUser\\UpdateUser.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwB8AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:14:46.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DbContextApplicationModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\DbContextApplicationModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\DbContextApplicationModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Infrastructure\\Migrations\\DbContextApplicationModelSnapshot.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\DbContextApplicationModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:09:49.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UpdateCreditValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\UpdateCredit\\UpdateCreditValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Commands\\UpdateCredit\\UpdateCreditValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Commands\\UpdateCredit\\UpdateCreditValidator.cs",
+              "RelativeToolTip": "Application\\Credits\\Commands\\UpdateCredit\\UpdateCreditValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:13:14.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UpdateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\UpdateUser\\UpdateUserValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Commands\\UpdateUser\\UpdateUserValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\UpdateUser\\UpdateUserValidator.cs",
+              "RelativeToolTip": "Application\\Users\\Commands\\UpdateUser\\UpdateUserValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:18:42.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CreateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\CreateUser\\CreateUserValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Commands\\CreateUser\\CreateUserValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\CreateUser\\CreateUserValidator.cs",
+              "RelativeToolTip": "Application\\Users\\Commands\\CreateUser\\CreateUserValidator.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwAoAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:02:11.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GetAllUsers.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Queries\\ListerUsers\\GetAllUsers.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Queries\\ListerUsers\\GetAllUsers.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Queries\\ListerUsers\\GetAllUsers.cs",
+              "RelativeToolTip": "Application\\Users\\Queries\\ListerUsers\\GetAllUsers.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:22:11.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetAllCredits.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Queries\\ListerCredits\\GetAllCredits.cs",
+              "RelativeDocumentMoniker": "Application\\Credits\\Queries\\ListerCredits\\GetAllCredits.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Credits\\Queries\\ListerCredits\\GetAllCredits.cs",
+              "RelativeToolTip": "Application\\Credits\\Queries\\ListerCredits\\GetAllCredits.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAawBsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:08:40.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DeleteUser.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\DeleteUser\\DeleteUser.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Commands\\DeleteUser\\DeleteUser.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\DeleteUser\\DeleteUser.cs",
+              "RelativeToolTip": "Application\\Users\\Commands\\DeleteUser\\DeleteUser.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:10:24.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CreateUser.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\CreateUser\\CreateUser.cs",
+              "RelativeDocumentMoniker": "Application\\Users\\Commands\\CreateUser\\CreateUser.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Users\\Commands\\CreateUser\\CreateUser.cs",
+              "RelativeToolTip": "Application\\Users\\Commands\\CreateUser\\CreateUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:51:17.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateAmortissementMensuelValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuelValidator.cs",
+              "RelativeDocumentMoniker": "Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuelValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuelValidator.cs",
+              "RelativeToolTip": "Application\\AmortissementsMensuels\\Commands\\CreateAmortissementMensuel\\CreateAmortissementMensuelValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:34:15.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAhwCEAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:46:57.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateBanqueValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Commands\\CreateBanque\\CreateBanqueValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Banques\\Commands\\CreateBanque\\CreateBanqueValidator.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Application\\Banques\\Commands\\CreateBanque\\CreateBanqueValidator.cs",
+              "RelativeToolTip": "Application\\Banques\\Commands\\CreateBanque\\CreateBanqueValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:17:24.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MappingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\CleanArchitecture\\src\\Application\\Common\\Mappings\\MappingExtensions.cs",
+              "RelativeDocumentMoniker": "..\\CleanArchitecture\\src\\Application\\Common\\Mappings\\MappingExtensions.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\CleanArchitecture\\src\\Application\\Common\\Mappings\\MappingExtensions.cs",
+              "RelativeToolTip": "..\\CleanArchitecture\\src\\Application\\Common\\Mappings\\MappingExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:16:08.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Domain.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs",
+              "RelativeToolTip": "Domain\\obj\\Debug\\net8.0\\Domain.AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:58:40.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "HistoriqueCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\HistoriqueCredit.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\HistoriqueCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Entities\\HistoriqueCredit.cs",
+              "RelativeToolTip": "Domain\\Entities\\HistoriqueCredit.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:04:15.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T13:06:01.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "EtatsCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Enums\\EtatsCredit.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\EtatsCredit.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\Domain\\Enums\\EtatsCredit.cs",
+              "RelativeToolTip": "Domain\\Enums\\EtatsCredit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T21:00:56.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "GestionCreditsBancaires.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Ranim\\Desktop\\Donet project\\GestionCreditsBancaires\\GestionCreditsBancaires.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "GestionCreditsBancaires.WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:08:02.357Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

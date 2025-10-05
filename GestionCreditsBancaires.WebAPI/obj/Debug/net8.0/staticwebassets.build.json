@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "dfkZhnWgjyKQvUdrhnZVnQt+odOYVzy/PbnCZW5ukMs=",
+  "Source": "GestionCreditsBancaires.WebAPI",
+  "BasePath": "_content/GestionCreditsBancaires.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

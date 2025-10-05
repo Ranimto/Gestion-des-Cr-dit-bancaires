@@ -1,0 +1,6 @@
+@GestionCreditsBancaires.WebAPI_HostAddress = http://localhost:5239
+
+GET {{GestionCreditsBancaires.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
